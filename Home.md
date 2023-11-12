@@ -1,15 +1,12 @@
 # Welcome to the public-docs wiki!
-# dsadas
+# subsection1
 
-saddasxz
-sd
+If GitHub still feels too technical, you can explore other documentation hosting platforms like Read the Docs, GitBook, or even a dedicated section on your website. Many of these platforms also support version control and collaborative editing.
 
-czx
-cs
-acas
-c 
-sac
-asc
-sa
-c sa
- as
+# subsection2
+
+If GitHub still feels too technical, you can explore other documentation hosting platforms like Read the Docs, GitBook, or even a dedicated section on your website. Many of these platforms also support version control and collaborative editing.
+
+# subsection3
+
+If GitHub still feels too technical, you can explore other documentation hosting platforms like Read the Docs, GitBook, or even a dedicated section on your website. Many of these platforms also support version control and collaborative editing.
