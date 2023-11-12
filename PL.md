@@ -9,3 +9,5 @@ If GitHub still feels too technical, you can explore other documentation hosting
 # sekcja3
 
 If GitHub still feels too technical, you can explore other documentation hosting platforms like Read the Docs, GitBook, or even a dedicated section on your website. Many of these platforms also support version control and collaborative editing.
+
+## skecja4
